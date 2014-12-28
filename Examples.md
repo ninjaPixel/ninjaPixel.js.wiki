@@ -1,0 +1,1 @@
+* [BarChart - calling the baked-in bar chart, from the browser](http://bl.ocks.org/ninjaPixel/e4c5e56432bf1bd5447a)
