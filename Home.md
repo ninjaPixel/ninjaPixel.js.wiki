@@ -4,7 +4,7 @@ If you have used the [reusable charts pattern](http://bost.ocks.org/mike/chart/)
 
 Perhaps an example will make things clearer:
     
-    export class BarChartSimpleExample extends ninjaPixel._Chart {        
+    export class MyNewChart extends ninjaPixel._Chart {        
         constructor() { super(); }
         
         plot(_selection) {  
@@ -17,3 +17,5 @@ Perhaps an example will make things clearer:
         }
       }
     }
+
+Have a look at the BarChartSimpleExample.ts file, to see a basic implementation. There is also a [block](http://bl.ocks.org/ninjaPixel/e02da414ffd3f14e193a) to demonstrate how it is called from the browser.
