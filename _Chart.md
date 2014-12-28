@@ -1,0 +1,1 @@
+Custom charts inherit from _Chart. This provides use of common functions and properties to the custom chart.
