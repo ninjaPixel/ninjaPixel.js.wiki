@@ -18,4 +18,4 @@ Perhaps an example will make things clearer:
       }
     }
 
-Have a look at the BarChartSimpleExample.ts file, to see a basic implementation. There is also a [block](http://bl.ocks.org/ninjaPixel/e02da414ffd3f14e193a) to demonstrate how it is called from the browser.
+Have a look at [BarChartSimpleExample.ts](https://github.com/ninjaPixel/ninjaPixel.js/blob/master/code/src/barChartSimpleExample.ts), to see a basic implementation. There is also a [block](http://bl.ocks.org/ninjaPixel/e02da414ffd3f14e193a) to demonstrate how it is called from the browser.
