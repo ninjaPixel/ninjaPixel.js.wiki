@@ -1,2 +1,2 @@
-* [BarChart - calling the baked-in bar chart, from the browser](http://bl.ocks.org/ninjaPixel/e4c5e56432bf1bd5447a)
+* [LineChart - calling the baked-in bar chart, from the browser](http://bl.ocks.org/ninjaPixel/e4c5e56432bf1bd5447a)
 * [BubbleChart - calling the baked-in chart. Includes tooltips](http://bl.ocks.org/ninjaPixel/ca9c408a63d47ccbdca3)
