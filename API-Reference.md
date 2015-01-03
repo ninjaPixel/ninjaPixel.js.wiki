@@ -6,7 +6,7 @@
 Any chart that extends ```_Chart``` will be able to call the following functions. Note that passing arguments to the function will set the relevant property and return the chart object, enabling multiple functions to be chained together. If a function is called and no parameters are supplied, then the relevant property is returned.
 
 
-<a name="axesOrigin" href="Properties#axesOrigin">#</a> chart.<b>axesOrigin</b>(<i>object</i>])
+<a name="axesOrigin" href="Properties#axesOrigin">#</a> chart.<b>axesOrigin</b>(<i>object</i>)
 
 Set the origin of the x and y axes by passing in an object with a numerical value for ```x``` and ```y```.
 
@@ -14,7 +14,7 @@ Set the origin of the x and y axes by passing in an object with a numerical valu
 chart.axesOrigin({x:0, y:0});
 ```
 
-<a name="itemFill" href="Properties#itemFill">#</a> chart.<b>itemFill</b>([function])
+<a name="itemFill" href="Properties#itemFill">#</a> chart.<b>itemFill</b>(<i>function</i>)
 
     itemStroke(_x): any {
         if (!arguments.length) return this._itemStroke;
