@@ -5,11 +5,10 @@
 ### Properties
 Any chart that extends ```_Chart``` will be able to call the following functions.
 
-    axesOrigin(_x): any {
-        if (!arguments.length) return this._axesOrigin;
-        this._axesOrigin = _x;
-        return this;
-    }
+chart.<b>axesOrigin</b>([])
+```javascript
+chart.axesOrigin({x:0, y:0});
+```
     itemFill(_x): any {
         if (!arguments.length) return this._itemFill;
         this._itemFill = _x;
