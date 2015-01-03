@@ -11,7 +11,7 @@ In most cases it is possible to style elements in CSS or in the code. For chart 
 ```
 For more generic stuff, which is unlikely to change in the chart's lifecycle, CSS is simpler. For example, the gridlines can be styled in CSS as follows:
 
-```javascript
+```css
     .ninja-horizontalGrid,
     .ninja-verticalGrid {
         stroke: lightgrey;
