@@ -6,7 +6,7 @@
 Any chart that extends ```_Chart``` will be able to call the following functions. Note that passing arguments to the function will set the relevant property and return the chart object, enabling multiple functions to be chained together. If a function is called and no parameters are supplied, then the relevant property is returned.
 
 
-chart.<b>axesOrigin</b>([origin])
+<a name="axesOrigin" href="Properties#axesOrigin">#</a> chart.<b>axesOrigin</b>([origin])
 
 Set the origin of the x and y axes by passing in an object with a numerical value for ```x``` and ```y```.
 
