@@ -23,7 +23,7 @@ When assigning an item's fill, by setting it to the ```this._itemFill``` propert
 
 ```javascript
 selection.style({
-          fill:       (d, i) => {return this._functor(this._itemFill, d, i);}
+            fill:       (d, i) => {return this._functor(this._itemFill, d, i);}
           })
 ```
 
