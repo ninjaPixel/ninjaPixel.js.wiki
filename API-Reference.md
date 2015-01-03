@@ -5,6 +5,7 @@
 ### Properties
 Any chart that extends ```_Chart``` will be able to call the following functions.
 
+Set the origin of the x and y axes by passing in an object with a numerical value for ```x``` and ```y```.
 chart.<b>axesOrigin</b>([origin])
 ```javascript
 chart.axesOrigin({x:0, y:0});
