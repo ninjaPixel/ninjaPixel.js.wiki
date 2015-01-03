@@ -8,6 +8,7 @@ Set the origin of the x and y axes by passing in an object with a numerical valu
 
 ```javascript
 chart.axesOrigin({x:0, y:0});
+chart.axesOrigin('blue');
 ```
 
 
