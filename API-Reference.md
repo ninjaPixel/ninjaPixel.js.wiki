@@ -5,7 +5,7 @@
 ### Properties
 Any chart that extends ```_Chart``` will be able to call the following functions.
 
-chart.<b>axesOrigin</b>([])
+chart.<b>axesOrigin</b>([origin])
 ```javascript
 chart.axesOrigin({x:0, y:0});
 ```
