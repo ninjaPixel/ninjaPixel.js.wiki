@@ -2,10 +2,9 @@
 
 <a name="data" href="Selections#data">#</a> selection.<b>data</b>([<i>values</i>[, <i>key</i>]])
 
-### Properties
-Any chart that extends ```_Chart``` will be able to call the following functions.
+## Properties
+Any chart that extends ```_Chart``` will be able to call the following functions. Note that passing arguments to the function will set the relevant property and return the chart object, enabling multiple functions to be chained together. If a function is called and no parameters are supplied, then the relevant property is returned.
 
-***
 
 chart.<b>axesOrigin</b>([origin])
 
