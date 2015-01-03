@@ -13,11 +13,9 @@ Set the origin of the x and y axes by passing in an object with a numerical valu
 ```javascript
 chart.axesOrigin({x:0, y:0});
 ```
-    itemFill(_x): any {
-        if (!arguments.length) return this._itemFill;
-        this._itemFill = _x;
-        return this;
-    }
+
+<a name="itemFill" href="Properties#itemFill">#</a> chart.<b>itemFill</b>([function])
+
     itemStroke(_x): any {
         if (!arguments.length) return this._itemStroke;
         this._itemStroke = _x;
