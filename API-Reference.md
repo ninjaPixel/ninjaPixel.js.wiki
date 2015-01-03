@@ -22,11 +22,11 @@ chart.itemFill(function(d){return d.color;})
 When assigning an item's fill, by setting it to the ```this._itemFill``` property, use the ```this._functor``` functor function as the variable could be either a variable or function:
 
 ```javascript
-                chart.style({
-                        opacity:    (d, i) => {return this._functor(itemOpacity, d, i);}, // Re-sets the opacity of the circle
-                        stroke:     (d, i) => {return this._functor(itemStroke, d, i);},
-                        fill:       (d, i) => {return this._functor(this._itemFill, d, i);}
-                    })
+selection.style({
+          opacity:    (d, i) => {return this._functor(itemOpacity, d, i);}, // Re-sets the opacity of the circle
+          stroke:     (d, i) => {return this._functor(itemStroke, d, i);},
+          fill:       (d, i) => {return this._functor(this._itemFill, d, i);}
+         })
 ```
 
     itemStroke(_x): any {
