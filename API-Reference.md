@@ -11,7 +11,7 @@ chart.axesOrigin({x:0, y:0})
 ```
 
 
-<a name="itemFill" href="Properties#itemFill">#</a> chart.<b>itemFill</b>(<i>string/function</i>)
+<a name="itemFill" href="Properties#itemFill">#</a> chart.<b>itemFill</b>(<i>string | function</i>)
 
 ```javascript
 chart.itemFill(function(d){return d.color;})
