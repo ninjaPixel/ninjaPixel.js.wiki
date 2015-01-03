@@ -10,6 +10,7 @@ Set the origin of the x and y axes by passing in an object with a numerical valu
 chart.axesOrigin({x:0, y:0});
 ```
 
+
 <a name="itemFill" href="Properties#itemFill">#</a> chart.<b>itemFill</b>(<i>function</i>)
 
 ```javascript
