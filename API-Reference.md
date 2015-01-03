@@ -12,14 +12,14 @@ chart.axesOrigin({x:0, y:0})
 
 
 <a name="itemFill" href="Properties#itemFill">#</a> chart.<b>itemFill</b>(<i>string | function</i>)
-
+Set the fill property with either a string or a function.
 ```javascript
 chart.itemFill('blue')
 ```
 ```javascript
 chart.itemFill(function(d){return d.color;})
 ```
-When assigning an item's fill, by setting it to the ```this._itemFill``` property, use the ```this._functor``` function, as the property could be either a variable or function:
+Internally, when assigning an item's fill, by setting it to the ```this._itemFill``` property, use the ```this._functor``` function, as the property could be either a variable or function:
 
 ```javascript
 selection.style({
