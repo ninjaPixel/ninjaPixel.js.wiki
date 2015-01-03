@@ -19,7 +19,7 @@ chart.itemFill('blue')
 ```javascript
 chart.itemFill(function(d){return d.color;})
 ```
-When assigning an item's fill, by setting it to the ```this._itemFill``` property, use the ```this._functor``` functor function as the variable could be either a variable or function:
+When assigning an item's fill, by setting it to the ```this._itemFill``` property, use the ```this._functor``` function, as the variable could be either a variable or function:
 
 ```javascript
 selection.style({
