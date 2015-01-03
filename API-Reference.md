@@ -14,11 +14,21 @@ chart.axesOrigin({x:0, y:0})
 <a name="itemFill" href="Properties#itemFill">#</a> chart.<b>itemFill</b>(<i>string | function</i>)
 
 ```javascript
-chart.itemFill(function(d){return d.color;})
+chart.itemFill('blue')
 ```
 ```javascript
 chart.itemFill(function(d){return d.color;})
 ```
+When assigning an item's fill, by setting it to the ```this._itemFill``` property, use the ```this._functor``` functor function as the variable could be either a variable or function:
+
+```javascript
+                chart.style({
+                        opacity:    (d, i) => {return this._functor(itemOpacity, d, i);}, // Re-sets the opacity of the circle
+                        stroke:     (d, i) => {return this._functor(itemStroke, d, i);},
+                        fill:       (d, i) => {return this._functor(this._itemFill, d, i);}
+                    })
+```
+
     itemStroke(_x): any {
         if (!arguments.length) return this._itemStroke;
         this._itemStroke = _x;
