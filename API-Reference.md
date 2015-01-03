@@ -27,67 +27,33 @@ selection.style({
             fill: (d, i) => {return this._functor(this._itemFill, d, i);}
           })
 ```
+<a name="itemStroke" href="Properties#itemStroke">#</a> chart.<b>itemStroke</b>(<i>string | function</i>)
 
-    itemStroke(_x): any {
-        if (!arguments.length) return this._itemStroke;
-        this._itemStroke = _x;
-        return this;
-    }
-    itemOpacity(_x): any {
-        if (!arguments.length) return this._itemOpacity;
-        this._itemOpacity = _x;
-        return this;
-    }
-    mouseOverItemOpacity(_x): any {
-        if (!arguments.length) return this._mouseOverItemOpacity;
-        this._mouseOverItemOpacity = _x;
-        return this;
-    }
-    mouseOverItemStroke(_x): any {
-        if (!arguments.length) return this._mouseOverItemStroke;
-        this._mouseOverItemStroke = _x;
-        return this;
-    }
-    transitionDelay(_x): any {
-        if (!arguments.length) return this._transitionDelay;
-        this._transitionDelay = _x;
-        return this;
-    }
-    y1Max(_x): any {
-        if (!arguments.length) return this._y1Max;
-        this._y1Max = _x;
-        return this;
-    }
-    y2Max(_x): any {
-        if (!arguments.length) return this._y2Max;
-        this._y2Max = _x;
-        return this;
-    }
-    y1Min(_x): any {
-        if (!arguments.length) return this._y1Min;
-        this._y1Min = _x;
-        return this;
-    }
-    y2Min(_x): any {
-        if (!arguments.length) return this._y2Min;
-        this._y2Min = _x;
-        return this;
-    }
-    xMax(_x): any {
-        if (!arguments.length) return this._xMax;
-        this._xMax = _x;
-        return this;
-    }
-    xMin(_x): any {
-        if (!arguments.length) return this._xMin;
-        this._xMin = _x;
-        return this;
-    }
-    plotBackground(_x): any {
-        if (!arguments.length) return this._plotBackground;
-        this._plotBackground = _x;
-        return this;
-    }
+<a name="itemOpacity" href="Properties#itemOpacity">#</a> chart.<b>itemOpacity</b>(<i>string | function</i>)
+
+<a name="mouseOverItemOpacity" href="Properties#mouseOverItemOpacity">#</a> chart.<b>mouseOverItemOpacity</b>(<i>string | function</i>)
+
+<a name="mouseOverItemStroke" href="Properties#mouseOverItemStroke">#</a> chart.<b>mouseOverItemStroke</b>(<i>string | function</i>)
+
+<a name="transitionDelay" href="Properties#transitionDelay">#</a> chart.<b>transitionDelay</b>(<i>string | function</i>)
+
+<a name="y1Max" href="Properties#y1Max">#</a> chart.<b>y1Max</b>(<i>number</i>)
+
+<a name="y2Max" href="Properties#y2Max">#</a> chart.<b>y2Max</b>(<i>number</i>)
+
+<a name="y1Min" href="Properties#y1Min">#</a> chart.<b>y1Min</b>(<i>number</i>)
+
+<a name="y2Min" href="Properties#y2Min">#</a> chart.<b>y2Min</b>(<i>number</i>)
+    
+<a name="xMax" href="Properties#xMax">#</a> chart.<b>xMax</b>(<i>number</i>)
+
+<a name="xMin" href="Properties#xMin">#</a> chart.<b>xMin</b>(<i>number</i>)
+
+<a name="plotBackground" href="Properties#plotBackground">#</a> chart.<b>plotBackground</b>(<i>boolean</i>)
+
+Will create a background, member of the class ```.ninja-background```. Use CSS to style this element.
+
+
     onMouseover(_x): any {
         if (!arguments.length) return this._onMouseover;
         this._onMouseover = _x;
