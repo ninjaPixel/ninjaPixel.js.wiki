@@ -23,10 +23,10 @@ When assigning an item's fill, by setting it to the ```this._itemFill``` propert
 
 ```javascript
 selection.style({
-          opacity:    (d, i) => {return this._functor(itemOpacity, d, i);}, // Re-sets the opacity of the circle
+          opacity:    (d, i) => {return this._functor(itemOpacity, d, i);},
           stroke:     (d, i) => {return this._functor(itemStroke, d, i);},
           fill:       (d, i) => {return this._functor(this._itemFill, d, i);}
-         })
+          })
 ```
 
     itemStroke(_x): any {
