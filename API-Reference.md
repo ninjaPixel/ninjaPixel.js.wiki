@@ -3,7 +3,6 @@ Any chart that extends ```_Chart``` will be able to call the following functions
 
 
 <a name="axesOrigin" href="Properties#axesOrigin">#</a> chart.<b>axesOrigin</b>(<i>object</i>)
-
 Set the origin of the x and y axes by passing in an object with a numerical value for ```x``` and ```y```. The origin is set when the internal functions ```_plotXAxis``` and ```_plotYAxis``` are called (these methods can be called as part of the implementation of a new chart, not by the end user). 
 
 ```javascript
@@ -12,7 +11,6 @@ chart.axesOrigin({x:0, y:0})
 
 
 <a name="itemFill" href="Properties#itemFill">#</a> chart.<b>itemFill</b>(<i>string | function</i>)
-
 Set the fill property with either a string or a function.
 ```javascript
 chart.itemFill('blue')
@@ -50,7 +48,6 @@ selection.style({
 <a name="xMin" href="Properties#xMin">#</a> chart.<b>xMin</b>(<i>number</i>)
 
 <a name="plotBackground" href="Properties#plotBackground">#</a> chart.<b>plotBackground</b>(<i>boolean</i>)
-
 Will create a background svg rect, which is member of the class ```.ninja-background```. Use CSS to style this element (see the [[Styling]] page).
 
 <a name="onMouseover" href="Properties#onMouseover">#</a> chart.<b>onMouseover</b>(<i>function</i>)
