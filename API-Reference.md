@@ -86,6 +86,15 @@ Will create a background svg rect, which is member of the class ```.ninja-backgr
 <a name="height" href="Properties#height">#</a> chart.<b>height</b>(<i>number</i>)  
 
 <a name="margin" href="Properties#margin">#</a> chart.<b>margin</b>(<i>object</i>)  
+The margin object must have the properties of top, bottom, left and right. EG:
+```javascript
+chart.margin({
+            top: 100,
+            bottom: 80,
+            left: 60,
+            right: 30
+        })
+```
 
 <a name="title" href="Properties#title">#</a> chart.<b>title</b>(<i>string</i>)  
 
