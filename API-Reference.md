@@ -53,104 +53,42 @@ selection.style({
 
 Will create a background svg rect, which is member of the class ```.ninja-background```. Use CSS to style this element (see the [[Styling]] page).
 
+<a name="onMouseover" href="Properties#onMouseover">#</a> chart.<b>onMouseover</b>(<i>function</i>)
 
-    onMouseover(_x): any {
-        if (!arguments.length) return this._onMouseover;
-        this._onMouseover = _x;
-        return this;
-    }
-    onMouseout(_x): any {
-        if (!arguments.length) return this._onMouseout;
-        this._onMouseout = _x;
-        return this;
-    }
-    onClick(_x): any {
-        if (!arguments.length) return this._onClick;
-        this._onClick = _x;
-        return this;
-    }
-    toolTip(_x): any {
-        if (!arguments.length) return this._toolTip;
-        this._toolTip = _x;
-        return this;
-    }
-    showToolTip(_x): any {
-        if (!arguments.length) return this._showToolTip;
-        this._showToolTip = _x;
-        return this;
-    }
-    plotVerticalGridTopping(_x): any {
-        if (!arguments.length) return this._plotVerticalGridTopping;
-        this._plotVerticalGridTopping = _x;
-        return this;
-    }
-    plotVerticalGrid(_x): any {
-        if (!arguments.length) return this._plotVerticalGrid;
-        this._plotVerticalGrid = _x;
-        return this;
-    }
-    plotHorizontalGridTopping(_x): any {
-        if (!arguments.length) return this._plotHorizontalGridTopping;
-        this._plotHorizontalGridTopping = _x;
-        return this;
-    }
-    plotHorizontalGrid(_x): any {
-        if (!arguments.length) return this._plotHorizontalGrid;
-        this._plotHorizontalGrid = _x;
-        return this;
-    }
-    transitionEase(_x): any {
-        if (!arguments.length) return this._transitionEase;
-        this._transitionEase = _x;
-        return this;
-    }
-    transitionDuration(_x): any {
-        if (!arguments.length) return this._transitionDuration;
-        this._transitionDuration = _x;
-        return this;
-    }
-    yAxis1Title(_x): any {
-        if (!arguments.length) return this._yAxis1Title;
-        this._yAxis1Title = _x;
-        return this;
-    }
-    yAxis2Title(_x): any {
-        if (!arguments.length) return this._yAxis2Title;
-        this._yAxis2Title = _x;
-        return this;
-    }
-    xAxisTitle(_x): any {
-        if (!arguments.length) return this._xAxisTitle;
-        this._xAxisTitle = _x;
-        return this;
-    }
-    width(_x): any {
-        if (!arguments.length) return this._width;
-        this._width = _x;
-        return this;
-    }
-    height(_x): any {
-        if (!arguments.length) return this._height;
-        this._height = _x;
-        return this;
-    }
-    margin(_x): any {
-        if (!arguments.length) return this._margin;
-        this._margin = _x;
-        return this;
-    }
-    title(_x): any {
-        if (!arguments.length) return this._title;
-        this._title = _x;
-        return this;
-    }
-    xAxisTextTransform(_x): any{
-       if (!arguments.length) return this._xAxisTextTransform;
-        this._xAxisTextTransform = _x;
-        return this; 
-    }
-    xAxisTickFormat(_x): any{
-       if (!arguments.length) return this._xAxisTickFormat;
-        this._xAxisTickFormat = _x;
-        return this; 
-    }
+<a name="onMouseout" href="Properties#onMouseout">#</a> chart.<b>onMouseout</b>(<i>function</i>)
+
+<a name="onClick" href="Properties#onClick">#</a> chart.<b>onClick</b>(<i>function</i>)
+
+<a name="toolTip" href="Properties#toolTip">#</a> chart.<b>toolTip</b>(<i>object</i>)
+
+<a name="showToolTip" href="Properties#showToolTip">#</a> chart.<b>showToolTip</b>(<i>boolean</i>)
+
+<a name="plotVerticalGridTopping" href="Properties#plotVerticalGridTopping">#</a> chart.<b>plotVerticalGridTopping</b>(<i>boolean</i>)
+
+<a name="plotVerticalGrid" href="Properties#plotVerticalGrid">#</a> chart.<b>plotVerticalGrid</b>(<i>boolean</i>)
+
+<a name="plotHorizontalGridTopping" href="Properties#plotHorizontalGridTopping">#</a> chart.<b>plotHorizontalGridTopping</b>(<i>boolean</i>)
+ 
+<a name="plotHorizontalGrid" href="Properties#plotHorizontalGrid">#</a> chart.<b>plotHorizontalGrid</b>(<i>boolean</i>)  
+
+<a name="transitionEase" href="Properties#transitionEase">#</a> chart.<b>transitionEase</b>(<i>string</i>)  
+
+<a name="transitionDuration" href="Properties#transitionDuration">#</a> chart.<b>transitionDuration</b>(<i>number</i>)  
+
+<a name="yAxis1Title" href="Properties#yAxis1Title">#</a> chart.<b>yAxis1Title</b>(<i>string</i>)  
+
+<a name="yAxis2Title" href="Properties#yAxis2Title">#</a> chart.<b>yAxis2Title</b>(<i>string</i>)  
+
+<a name="xAxisTitle" href="Properties#xAxisTitle">#</a> chart.<b>xAxisTitle</b>(<i>string</i>)
+
+<a name="width" href="Properties#width">#</a> chart.<b>width</b>(<i>number</i>)  
+
+<a name="height" href="Properties#height">#</a> chart.<b>height</b>(<i>number</i>)  
+
+<a name="margin" href="Properties#margin">#</a> chart.<b>margin</b>(<i>object</i>)  
+
+<a name="title" href="Properties#title">#</a> chart.<b>title</b>(<i>string</i>)  
+
+<a name="xAxisTextTransform" href="Properties#xAxisTextTransform">#</a> chart.<b>xAxisTextTransform</b>(<i>string</i>)  
+
+<a name="xAxisTickFormat" href="Properties#xAxisTickFormat">#</a> chart.<b>xAxisTickFormat</b>(<i>string</i>)  
