@@ -96,5 +96,8 @@ chart.margin({
 <a name="title" href="Properties#title">#</a> chart.<b>title</b>(<i>string</i>)  
 
 <a name="xAxisTextTransform" href="Properties#xAxisTextTransform">#</a> chart.<b>xAxisTextTransform</b>(<i>string</i>)  
-
+EG
+```javascript
+chart.xAxisTextTransform('rotate(-90) translate(-10,-13)');
+```
 <a name="xAxisTickFormat" href="Properties#xAxisTickFormat">#</a> chart.<b>xAxisTickFormat</b>(<i>string</i>)  
