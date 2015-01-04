@@ -51,7 +51,7 @@ selection.style({
 
 <a name="plotBackground" href="Properties#plotBackground">#</a> chart.<b>plotBackground</b>(<i>boolean</i>)
 
-Will create a background, member of the class ```.ninja-background```. Use CSS to style this element.
+Will create a background, member of the class ```.ninja-background```. Use CSS to style this element (see the [[Styling]] page).
 
 
     onMouseover(_x): any {
