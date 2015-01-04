@@ -47,7 +47,7 @@ selection.style({
 
 <a name="xMin" href="Properties#xMin">#</a> chart.<b>xMin</b>(<i>number</i>)
 
-<a name="plotBackground" href="Properties#plotBackground">#</a> chart.<b>plotBackground</b>(<i>boolean</i>)
+<a name="plotBackground" href="Properties#plotBackground">#</a> chart.<b>plotBackground</b>(<i>boolean</i>)  
 Will create a background svg rect, which is member of the class ```.ninja-background```. Use CSS to style this element (see the [[Styling]] page).
 
 <a name="onMouseover" href="Properties#onMouseover">#</a> chart.<b>onMouseover</b>(<i>function</i>)
