@@ -20,3 +20,13 @@ For more generic stuff, which is unlikely to change in the chart's lifecycle, CS
 ```
 
 The classes of all svg elements created by ninjaPixel.js are prefixed with `ninja-`, to reduce the chance of name clashes.
+
+###Background
+
+See the fill property of ```.ninja-background``` to change the background color. Also, just setting the stroke is an easy way to outline the plot area, as seen in [this blo.ck](http://bl.ocks.org/ninjaPixel/ca9c408a63d47ccbdca3).
+```css
+    .ninja-background{
+        fill: none;
+        stroke: #333333;
+    }
+```
