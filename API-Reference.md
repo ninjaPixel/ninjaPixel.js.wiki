@@ -29,13 +29,13 @@ selection.style({
 ```
 <a name="itemStroke" href="Properties#itemStroke">#</a> chart.<b>itemStroke</b>(<i>string | function</i>)
 
-<a name="itemOpacity" href="Properties#itemOpacity">#</a> chart.<b>itemOpacity</b>(<i>string | function</i>)
+<a name="itemOpacity" href="Properties#itemOpacity">#</a> chart.<b>itemOpacity</b>(<i>number | function</i>)
 
-<a name="mouseOverItemOpacity" href="Properties#mouseOverItemOpacity">#</a> chart.<b>mouseOverItemOpacity</b>(<i>string | function</i>)
+<a name="mouseOverItemOpacity" href="Properties#mouseOverItemOpacity">#</a> chart.<b>mouseOverItemOpacity</b>(<i>number | function</i>)
 
 <a name="mouseOverItemStroke" href="Properties#mouseOverItemStroke">#</a> chart.<b>mouseOverItemStroke</b>(<i>string | function</i>)
 
-<a name="transitionDelay" href="Properties#transitionDelay">#</a> chart.<b>transitionDelay</b>(<i>string | function</i>)
+<a name="transitionDelay" href="Properties#transitionDelay">#</a> chart.<b>transitionDelay</b>(<i>number | function</i>)
 
 <a name="y1Max" href="Properties#y1Max">#</a> chart.<b>y1Max</b>(<i>number</i>)
 
