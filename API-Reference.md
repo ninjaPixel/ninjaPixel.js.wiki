@@ -1,4 +1,4 @@
-Custom charts that inherit from ```_Chart``` open up the following functions to the end user:
+Custom charts which inherit from ```_Chart``` will automatically have the following functions available to the end user:
 
 ## Properties
 Any chart that extends ```_Chart``` will be able to call the following functions. Note that passing arguments to the function will set the relevant property and return the chart object, enabling multiple functions to be chained together. If a function is called and no parameters are supplied, then the relevant property is returned.
