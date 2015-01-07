@@ -4,8 +4,8 @@ Custom charts which inherit from ```_Chart``` will automatically have various fu
 
 ##Baked-In Charts
 
-* [[Bar]]
-* [[Line]]
+* [[BarChart]]
+* [[LineChart]]
 * [[Histogram]]
-* [[Bubble]]
+* [[BubbleChart]]
 
