@@ -2,3 +2,5 @@ Plot histograms using the ninjaPixel.Histogram class. See an example [here](http
 
 ##Properties
 
+<a name="plotFrequency" href="Histogram#plotFrequency">#</a> chart.<b>plotFrequency</b>(<i>boolean</i>)  
+If set to true, the frequency of data bins will be plotted on the y-axis. If false, then the probability will be plotted on the y-axis.
