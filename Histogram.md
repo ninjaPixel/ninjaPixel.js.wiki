@@ -7,6 +7,6 @@ If set to true, the frequency of data bins will be plotted on the y-axis. If fal
 
 <a name="bins" href="Histogram#bins">#</a> chart.<b>bins</b>(<i>d3 object</i>)  
 Supply a d3 object to specify the bins. E.G.:
-```javascript```
-.bins(d3.scale.linear().ticks(15))
+```javascript
+chart.bins(d3.scale.linear().ticks(15))
 ```
