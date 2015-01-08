@@ -4,7 +4,7 @@ If you have used the [reusable charts pattern](http://bost.ocks.org/mike/chart/)
 
 A new chart would be created like so:
     
-    export class MyNewChart extends ninjaPixel._Chart {        
+    export class MyNewChart extends ninjaPixel.Chart {        
         constructor() { super(); }
         
         plot(_selection) {  
