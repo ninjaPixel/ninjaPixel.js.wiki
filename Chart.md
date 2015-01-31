@@ -102,7 +102,7 @@ chart.xAxisTextTransform('rotate(-90) translate(-10,-13)');
 ```
 <a name="xAxisTickFormat" href="Chart#xAxisTickFormat">#</a> chart.<b>xAxisTickFormat</b>(<i>string</i>)  
 ```javascript
-chart..xAxisTickFormat(d3.time.format('%a %e %b'));
+chart.xAxisTickFormat(d3.time.format('%a %e %b'));
 ````
 
 <a name="xAxisTicks" href="Chart#xAxisTicks">#</a> chart.<b>xAxisTicks</b>(<i>d3 ticks</i>)  
