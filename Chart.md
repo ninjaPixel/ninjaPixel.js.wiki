@@ -101,3 +101,8 @@ Supply a transform to apply to the X-Axis text elements. EG:
 chart.xAxisTextTransform('rotate(-90) translate(-10,-13)');
 ```
 <a name="xAxisTickFormat" href="Chart#xAxisTickFormat">#</a> chart.<b>xAxisTickFormat</b>(<i>string</i>)  
+
+<a name="xAxisTicks" href="Chart#xAxisTicks">#</a> chart.<b>xAxisTicks</b>(<i>d3 ticks</i>)  
+```javascript
+chart.xAxisTicks(d3.time.fridays);
+```
