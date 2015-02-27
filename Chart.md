@@ -109,3 +109,8 @@ chart.xAxisTickFormat(d3.time.format('%a %e %b'));
 ```javascript
 chart.xAxisTicks(d3.time.fridays);
 ```
+
+<a name="yAxisTickFormat" href="Chart#yAxisTickFormat">#</a> chart.<b>yAxisTickFormat</b>(<i>string</i>)  
+
+
+<a name="yAxisTicks" href="Chart#yAxisTicks">#</a> chart.<b>yAxisTicks</b>(<i>d3 ticks</i>)  
