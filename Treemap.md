@@ -14,3 +14,9 @@ chart.itemFontSize(function(d, i){
         return Math.ceil(size) + 'px';
 })
 ```
+
+<a name="itemTextOffsetLeft" href="Treemap#itemTextOffsetLeft">#</a> chart.<b>itemTextOffsetLeft</b>(<i>func</i>)  
+A function (or number) to offset the the node text by, along the X axis.
+
+<a name="itemTextOffsetTop" href="Treemap#itemTextOffsetTop">#</a> chart.<b>itemTextOffsetTop</b>(<i>func</i>)  
+A function (or number) to offset the the node text by, along the Y axis.
