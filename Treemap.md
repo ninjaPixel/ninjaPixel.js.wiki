@@ -22,7 +22,7 @@ A function (or number) to offset the the node text by, along the X axis.
 A function (or number) to offset the the node text by, along the Y axis.
 
 ##The Data
-The data object, passed to this class, must follow this pattern:
+The data object, passed to this class, must have **children** objects with **name** and **size** properties. Follow this pattern:
 
 ```javascript
 var data = {
