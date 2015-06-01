@@ -8,4 +8,5 @@ Custom charts which inherit from ```_Chart``` will automatically have various fu
 * [[LineChart]]
 * [[Histogram]]
 * [[BubbleChart]]
+* [[Treemap]]
 
