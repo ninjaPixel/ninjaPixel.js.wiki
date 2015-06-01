@@ -1,4 +1,4 @@
-Plot treempas using the ninjaPixel.Treemap class.
+Plot treemaps using the ninjaPixel.Treemap class. Example [here](http://bl.ocks.org/ninjaPixel/8eee33d561868441240d).
 
 ##Properties
 The treemap is different to the common XY chart types. Properties unique (at time of writing) to it are:
