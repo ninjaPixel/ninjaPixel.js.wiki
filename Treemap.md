@@ -21,7 +21,7 @@ A function (or number) to offset the the node text by, along the X axis.
 <a name="itemTextOffsetTop" href="Treemap#itemTextOffsetTop">#</a> chart.<b>itemTextOffsetTop</b>(<i>func</i>)  
 A function (or number) to offset the the node text by, along the Y axis.
 
-##The Data
+## The Data
 The data object, passed to this class, must have **children** objects with **name** and **size** properties. Follow this pattern:
 
 ```javascript
