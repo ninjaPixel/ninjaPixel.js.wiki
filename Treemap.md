@@ -1,6 +1,6 @@
 Plot treemaps using the ninjaPixel.Treemap class. Example [here](http://bl.ocks.org/ninjaPixel/8eee33d561868441240d).
 
-##Properties
+## Properties
 The treemap is different to the common XY chart types. Properties unique (at time of writing) to it are:
 
 <a name="nodeText" href="Treemap#nodeText">#</a> chart.<b>nodeText</b>(<i>func</i>)  
